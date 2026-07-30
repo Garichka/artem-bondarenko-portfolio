@@ -37,13 +37,13 @@
 
     <!-- Mini Projects Summary (Fast Overview) -->
     <div class="max-w-2xl mb-8">
-        <p class="text-slate-300 font-medium text-sm mb-3" data-i18n="about_summary_intro">
+        <p class="text-slate-200 font-medium text-sm sm:text-base mb-4" data-i18n="about_summary_intro">
             {{ profile.i18n.en.about_summary_intro }}
         </p>
-        <ul class="space-y-2 text-slate-400 text-sm pl-1" data-i18n-list="about_projects_summary">
+        <ul class="space-y-3 text-slate-400 text-sm pl-1" data-i18n-list="about_projects_summary">
             {% for summary in profile.i18n.en.about_projects_summary %}
-                <li class="flex items-start gap-2">
-                    <span class="text-teal-400 text-xs">▹</span>
+                <li class="flex items-start gap-3 leading-relaxed">
+                    <span class="text-teal-400 text-xs mt-1">▹</span>
                     <span>{{ summary }}</span>
                 </li>
             {% endfor %}
@@ -54,7 +54,7 @@
     <div class="mb-10">
         <a href="{% static profile.resume_url %}"
            download
-           class="inline-flex items-center gap-2 border border-teal-400 text-teal-400 font-mono text-sm px-6 py-3 rounded hover:bg-teal-400/10 transition-colors shadow-lg hover:shadow-teal-400/10">
+           class="inline-flex items-center gap-2 border border-teal-400 text-teal-400 font-mono text-sm px-6 py-3.5 rounded hover:bg-teal-400/10 transition-colors shadow-lg hover:shadow-teal-400/10">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
             </svg>
