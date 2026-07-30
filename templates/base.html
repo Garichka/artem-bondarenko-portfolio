@@ -1,9 +1,21 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% block title %}{{ profile.i18n.en.name }} — Python Developer{% endblock %}</title>
+    <!-- Favicons & Web Manifest -->
+    <link rel="apple-touch-icon" sizes="180x180" href="{% static 'images/apple-touch-icon.png' %}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{% static 'images/favicon-32x32.png' %}">
+    <link rel="icon" type="image/png" sizes="16x16" href="{% static 'images/favicon-16x16.png' %}">
+    <link rel="manifest" href="{% static 'images/site.webmanifest' %}">
+        <!-- Open Graph / Facebook / Telegram -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://artem-bondarenko-portfolio.onrender.com/">
+    <meta property="og:title" content="Artem Bondarenko — Developer Portfolio">
+    <meta property="og:description" content="Python/Django Developer Portfolio & CV with instant multi-language support.">
+    <meta property="og:image" content="https://artem-bondarenko-portfolio.onrender.com/static/images/og-preview.png">
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-slate-900 text-slate-100 font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-teal-300 selection:text-teal-900">
